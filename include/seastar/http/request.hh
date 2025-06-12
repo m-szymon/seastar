@@ -60,6 +60,7 @@ struct request {
     sstring _method;
     sstring _url;
     sstring _version;
+    std::chrono::steady_clock::time_point _received_time;
     ctclass content_type_class;
     size_t content_length = 0;
     mutable size_t _bytes_written = 0;

@@ -168,6 +168,7 @@ public:
             }
         } else {
             _state = state::done;
+            _req->_received_time = std::chrono::steady_clock::now();
         }
         return p;
     }
